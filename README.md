@@ -1,8 +1,8 @@
 # Ziyi Yang
 
-Developer building **full-stack web apps** and **developer / CLI tools**. I care about clear documentation, tests, and software that other people can actually run.
+Developer building **full-stack web apps** and **developer tools** in TypeScript, Go and Python. I care about clear documentation, tests, and software that other people can actually run.
 
-开发者，目前在做全栈 Web 应用和命令行工具，注重文档、测试，以及别人也能跑起来的代码。
+开发者，用 TypeScript、Go 和 Python 做全栈 Web 应用和开发者工具，注重文档、测试，以及别人也能跑起来的代码。
 
 ## Featured project: [StayDeal](https://github.com/ziyiyang2000/staydeal-app)
 
@@ -33,6 +33,33 @@ Prices and providers are **seeded demo data** behind a mock adapter — no live 
 
 [Repository](https://github.com/ziyiyang2000/staydeal-app) · [Chinese README](https://github.com/ziyiyang2000/staydeal-app/blob/main/README_zh.md)
 
+## Developer tools
+
+Three newer open-source tools, each with tests, CI, a v0.1.0 release and an English / 中文 README.
+
+### [pingboard](https://github.com/ziyiyang2000/pingboard) · Go
+
+**HTTP uptime and latency monitor with a static status page.** One YAML file of endpoints; status, body and latency assertions; p50/p95/p99 stats; JSONL history; output as a table, JSON, Markdown or a self-contained HTML page. Prebuilt binaries for Linux, macOS and Windows.
+
+[![CI](https://github.com/ziyiyang2000/pingboard/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/pingboard/actions/workflows/ci.yml)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+
+### [envguard](https://github.com/ziyiyang2000/envguard) · TypeScript
+
+**Validate `.env` files against a typed schema and catch config drift between environments.** Flags missing, empty and undeclared variables and secrets reused across dev / staging / production. Also generates `.env.example`. CLI plus a zero-dependency library.
+
+[![CI](https://github.com/ziyiyang2000/envguard/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/envguard/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+
+### [hookrelay](https://github.com/ziyiyang2000/hookrelay) · Python
+
+**Self-hosted webhook relay.** Verifies GitHub, Stripe and HMAC signatures, stores events durably in SQLite, and fans them out to several destinations. Failed deliveries retry with exponential backoff and can be replayed. Includes a live dashboard.
+
+[![CI](https://github.com/ziyiyang2000/hookrelay/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/hookrelay/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+
 ## Other projects
 
 | Project | Description |
@@ -60,7 +87,13 @@ Technologies used in the repositories above:
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ## Why sponsor
 
