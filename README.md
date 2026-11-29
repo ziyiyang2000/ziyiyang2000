@@ -14,10 +14,11 @@ Open source enthusiast focused on practical contributions: documentation improve
 
 | Project | Description |
 |---------|-------------|
+| [📋 personal-task-manager](https://github.com/ziyiyang2000/personal-task-manager) | Modular Python CLI task manager with categories, priorities, storage & reporting |
+| [📚 knowledge-base-cli](https://github.com/ziyiyang2000/knowledge-base-cli) | Tag-based personal knowledge base with search and modular design |
 | [📁 file-organizer](https://github.com/ziyiyang2000/file-organizer) | Clean Python CLI to organize files by extension or date |
 | [🤝 open-source-contribution-toolkit](https://github.com/ziyiyang2000/open-source-contribution-toolkit) | Templates & checklists for better open source contributions |
 | [🛠️ simple-file-tools](https://github.com/ziyiyang2000/simple-file-tools) | Simple Python utilities for everyday file tasks |
-| [📝 open-source-notes](https://github.com/ziyiyang2000/open-source-notes) | Personal notes on contributing to open source |
 
 ## 📊 GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ziyiyang2000&show_icons=true&theme=tokyonight&hide_border=true)
