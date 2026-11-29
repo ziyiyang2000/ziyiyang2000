@@ -1,18 +1,24 @@
 # Hi there, I'm Ziyi Yang 👋
 
-## About Me
-I'm interested in open source software and contributing to the community.
+[![GitHub followers](https://img.shields.io/github/followers/ziyiyang2000?style=social)](https://github.com/ziyiyang2000)
+[![GitHub stars](https://img.shields.io/github/stars/ziyiyang2000?style=social)](https://github.com/ziyiyang2000)
 
-- 🐱 Learning and exploring various open source projects
-- 📚 Helping with documentation, issue triage, and small improvements
-- 🚀 Looking to support and be supported by the open source ecosystem
+## 🐱 About Me
+Open source enthusiast passionate about contributing to the community through documentation, issue triage, small tools, and supporting maintainers.
 
-## Current Focus
-- Improving my contributions to open source
-- Building small useful tools and sharing them
+- 📚 Interested in improving open source sustainability
+- 🚀 Building and sharing small useful utilities
+- 💬 Helping with community support and docs
 
-## Get in Touch
-Feel free to reach out if you want to collaborate on open source projects!
+## 📂 Featured Projects
+- [simple-file-tools](https://github.com/ziyiyang2000/simple-file-tools) - Simple Python utilities for file operations
+- [open-source-notes](https://github.com/ziyiyang2000/open-source-notes) - Notes on open source contributions
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ziyiyang2000&show_icons=true&theme=tokyonight)
+
+## 💬 Let's Connect
+Feel free to open issues or PRs on my projects, or reach out for collaboration!
 
 ---
-*This profile is part of my journey in open source.*
+*Supporting open source one contribution at a time.*
