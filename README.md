@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Ziyi Yang 👋
 
-<!--
-**ziyiyang2000/ziyiyang2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I'm interested in open source software and contributing to the community.
 
-Here are some ideas to get you started:
+- 🐱 Learning and exploring various open source projects
+- 📚 Helping with documentation, issue triage, and small improvements
+- 🚀 Looking to support and be supported by the open source ecosystem
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Improving my contributions to open source
+- Building small useful tools and sharing them
+
+## Get in Touch
+Feel free to reach out if you want to collaborate on open source projects!
+
+---
+*This profile is part of my journey in open source.*
