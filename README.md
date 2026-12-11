@@ -1,174 +1,273 @@
-# Ziyi Yang
+<div align="center">
 
-Developer building **full-stack web apps**, **developer tools** and small, well-tested projects across **data/ML, systems, desktop and games** — in TypeScript, Python, Go and Rust. I care about clear documentation, tests, and software that other people can actually run.
+# ZIYI YANG
 
-开发者，用 TypeScript、Python、Go 和 Rust 做全栈 Web 应用、开发者工具，以及数据/机器学习、系统工具、桌面应用和小游戏等项目。注重文档、测试，以及别人也能跑起来的代码。
+### Engineering simulations, generative systems and developer tools — from the physics engine to the interface.
 
-## Featured project: [StayDeal](https://github.com/ziyiyang2000/staydeal-app)
+### 从物理引擎到用户界面，构建仿真系统、生成式系统与开发者工具。
 
-**Compare hotel prices across providers, explore 90-day price history, and get alerted when a watched hotel gets cheaper.**
+<br/>
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+<br/>
+
+**Interactive simulations that run entirely in the browser · 在浏览器中完整运行的交互式仿真**
+
+</div>
+
+---
+
+## ✦ Flagship projects · 旗舰项目
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🪐 Orbitalis
+**Gravitational N-Body Observatory**
+**引力 N 体模拟观测台**
+
+<a href="https://github.com/ziyiyang2000/orbitalis"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/collision.png" alt="Orbitalis simulating a collision of two galaxies" /></a>
+
+**[▶ Launch the observatory · 启动观测台](https://ziyiyang2000.github.io/orbitalis/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/orbitalis)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🎛️ AetherFlow
+**Node-Based Generative Art Studio**
+**节点式生成艺术工作室**
+
+<a href="https://github.com/ziyiyang2000/aetherflow"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/studio.png" alt="AetherFlow node editor with a live generative art preview" /></a>
+
+**[▶ Open the studio · 打开工作室](https://ziyiyang2000.github.io/aetherflow/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/aetherflow)
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🪐 [Orbitalis](https://github.com/ziyiyang2000/orbitalis) — Gravitational N-Body Observatory
+
+[![CI](https://github.com/ziyiyang2000/orbitalis/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/orbitalis/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?logo=html5&logoColor=white) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-success) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+**Thousands of bodies, one force: gravity. Watch galaxies collide in real time, right in your browser.**
+
+**数千个天体，同一种力：引力。在浏览器中实时观看星系碰撞。**
+
+<p align="center">
+  <a href="https://ziyiyang2000.github.io/orbitalis/"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/galaxy.png" alt="Orbitalis spiral galaxy scenario" width="900" /></a>
+</p>
+
+<table>
+<tr>
+<td width="33%"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/quadtree.png" alt="Barnes–Hut quadtree overlay" /></td>
+<td width="33%"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/figure8.png" alt="Figure-eight three-body choreography" /></td>
+<td width="33%"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/solar-zh.png" alt="Star system with asteroid belt, Chinese UI" /></td>
+</tr>
+<tr>
+<td align="center"><sub>Barnes–Hut quadtree · 四叉树可视化</sub></td>
+<td align="center"><sub>Figure-eight three-body orbit · 三体 8 字轨道</sub></td>
+<td align="center"><sub>Star system, 中文界面 · 恒星系统</sub></td>
+</tr>
+</table>
+
+| | |
+|---|---|
+| 🌳 **Barnes–Hut quadtree** | Near O(n log n) gravity with an adjustable opening angle θ, checked against an exact O(n²) reference solver · 近似 O(n log n) 引力计算，θ 可调，并与精确的 O(n²) 求解器对照验证 |
+| 🧭 **Three integrators** | Symplectic leapfrog, RK4 and semi-implicit Euler — switch live and compare · 辛蛙跳、RK4 与半隐式欧拉，可实时切换对比 |
+| 🌌 **Seven scenarios** | Galaxy collision, spiral galaxy, star system, figure-eight orbit, cluster collapse, circumbinary disk, random cloud · 星系碰撞、螺旋星系、恒星系统、8 字轨道、星团坍缩、双星盘、随机云 |
+| 📈 **Live telemetry** | FPS, step time, total energy and energy drift, with a scrolling energy chart · 帧率、单步耗时、总能量与能量漂移，附实时能量曲线 |
+| 🖱️ **Hands-on** | Launch bodies by dragging, inspect and remove bodies, pan, zoom, export JSON / PNG, share via URL · 拖拽发射天体，查看与移除，平移缩放，导出 JSON / PNG，通过链接分享 |
+| 🪶 **Zero dependencies** | TypeScript + Canvas 2D, bilingual English / 中文 UI, deployed to GitHub Pages by CI · 零运行时依赖，中英双语界面，由 CI 部署到 GitHub Pages |
+
+<div align="center">
+
+**[▶ Launch Orbitalis · 启动 Orbitalis](https://ziyiyang2000.github.io/orbitalis/)** &nbsp;·&nbsp; [Repository · 仓库](https://github.com/ziyiyang2000/orbitalis) &nbsp;·&nbsp; [中文说明](https://github.com/ziyiyang2000/orbitalis/blob/main/README_zh.md)
+
+</div>
+
+---
+
+### 🎛️ [AetherFlow](https://github.com/ziyiyang2000/aetherflow) — Node-Based Generative Art Studio
+
+[![CI](https://github.com/ziyiyang2000/aetherflow/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/aetherflow/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?logo=html5&logoColor=white) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-success) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+**Wire nodes together, watch art emerge. Procedural visuals and looping motion graphics — no code, no install, no account.**
+
+**连接节点，让艺术自然生长。程序化视觉与循环动态图形——无需代码、无需安装、无需账号。**
+
+<p align="center">
+  <a href="https://ziyiyang2000.github.io/aetherflow/"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/studio.png" alt="AetherFlow studio with the node graph and live output" width="900" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-aurora.png" alt="Aurora flow" width="150" />
+  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-plasma.png" alt="Neon plasma" width="150" />
+  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-cells.png" alt="Organic cells" width="150" />
+  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-kaleido.png" alt="Kaleidoscope" width="150" />
+  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-tiles.png" alt="Pulsing tiles" width="150" />
+  <br/><sub>Five starter templates: Aurora flow · Neon plasma · Organic cells · Kaleidoscope · Pulsing tiles<br/>五个内置模板：极光流 · 霓虹等离子 · 有机细胞 · 万花筒 · 脉动瓷砖</sub>
+</p>
+
+| | |
+|---|---|
+| 🧩 **Visual node editor** | Infinite canvas, typed ports (number, vector, colour) with automatic conversion · 无限画布，类型化端口（数值、向量、颜色），自动类型转换 |
+| 🔢 **28 node types** | Noise, fractal noise, Worley cells, SDFs, domain warp, tiling, polar coordinates, kaleidoscope, colour ramps and blend modes · 噪声、分形噪声、Worley 细胞、SDF、域扭曲、平铺、极坐标、万花筒、色彩渐变与混合模式 |
+| 👁️ **Live previews** | Every node shows a thumbnail of its own output · 每个节点都实时显示自身输出的缩略图 |
+| ⏱️ **Animation timeline** | Play, pause, scrub; the Time node drives evolving motion · 播放、暂停、拖动时间轴，由 Time 节点驱动动态变化 |
+| 🛡️ **Safe editing** | Cycle detection, undo/redo, duplicate, and auto layout · 环路检测、撤销/重做、复制与自动布局 |
+| 📤 **Save, share, export** | JSON projects, graphs shared inside a URL, PNG up to 4096², 6-second WebM clips · JSON 工程、通过链接分享整张图、最高 4096² PNG、6 秒 WebM 视频 |
+
+<table>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/kaleidoscope.png" alt="AetherFlow kaleidoscope graph" /></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/plasma-zh.png" alt="AetherFlow neon plasma with the Chinese UI" /></td>
+</tr>
+<tr>
+<td align="center"><sub>Kaleidoscope graph · 万花筒节点图</sub></td>
+<td align="center"><sub>Neon plasma, 中文界面 · 霓虹等离子</sub></td>
+</tr>
+</table>
+
+<div align="center">
+
+**[▶ Open AetherFlow · 打开 AetherFlow](https://ziyiyang2000.github.io/aetherflow/)** &nbsp;·&nbsp; [Repository · 仓库](https://github.com/ziyiyang2000/aetherflow) &nbsp;·&nbsp; [中文说明](https://github.com/ziyiyang2000/aetherflow/blob/main/README_zh.md)
+
+</div>
+
+---
+
+## ◈ More projects · 更多项目
+
+The projects below all have GitHub Actions CI.
+以下项目均配有 GitHub Actions CI。
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[StayDeal](https://github.com/ziyiyang2000/staydeal-app)** · Next.js · Prisma · Auth.js<br/>
+Hotel price comparison, 90-day price history and price-drop alerts. Uses seeded demo data, not live booking sites.<br/>
+酒店比价、90 天价格走势与降价提醒。使用预置演示数据，不连接真实订票网站。<br/>
 [![CI](https://github.com/ziyiyang2000/staydeal-app/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/staydeal-app/actions/workflows/ci.yml)
-![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma)
-![Auth.js](https://img.shields.io/badge/Auth.js-NextAuth-black)
-![Recharts](https://img.shields.io/badge/Recharts-charts-8884d8)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-48_unit_tests-6E9F18?logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-e2e-2EAD33?logo=playwright&logoColor=white)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/ziyiyang2000/staydeal-app/blob/main/LICENSE)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/staydeal-app/main/docs/screenshots/home.png" alt="StayDeal home page showing hotel search and featured stays" width="900" />
-</p>
+</td>
+<td width="50%" valign="top">
 
-- Multi-provider price comparison, filters, and a deal score
-- Interactive 90-day price history charts
-- Watchlist and price-drop alerts, including a scheduled price-check API route
-- Auth.js login, English / 简体中文, and dark mode
-- 48 Vitest unit tests and Playwright end-to-end tests, with GitHub Actions CI on every push
-
-Prices and providers are **seeded demo data** behind a mock adapter — no live booking sites are called. The adapter interface is written so a real integration can be added later.
-
-[Repository](https://github.com/ziyiyang2000/staydeal-app) · [Chinese README](https://github.com/ziyiyang2000/staydeal-app/blob/main/README_zh.md)
-
-## Projects by area
-
-Each project has tests, GitHub Actions CI and an English / 中文 README; everything except StayDeal also ships a v0.1.0 release.
-
-| Area | Project | Stack |
-|------|---------|-------|
-| Web | [StayDeal](https://github.com/ziyiyang2000/staydeal-app) — hotel price comparison and price-drop alerts (featured above) | Next.js · Prisma · Auth.js |
-| Developer tools | [pingboard](https://github.com/ziyiyang2000/pingboard) · [envguard](https://github.com/ziyiyang2000/envguard) · [hookrelay](https://github.com/ziyiyang2000/hookrelay) | Go · TypeScript · Python |
-| Data & ML | [ledgerml](https://github.com/ziyiyang2000/ledgerml) — reproducible ML experiments | Python · scikit-learn |
-| Systems | [dupehound](https://github.com/ziyiyang2000/dupehound) — fast duplicate-file finder | Rust · BLAKE3 · rayon |
-| Desktop | [Pomodesk](https://github.com/ziyiyang2000/pomodesk) — Pomodoro timer and time tracker | Electron · React |
-| Games & graphics | [Stackfall](https://github.com/ziyiyang2000/stackfall) — browser puzzle game, [playable online](https://ziyiyang2000.github.io/stackfall/) | TypeScript · Canvas |
-
-### Developer tools
-
-#### [pingboard](https://github.com/ziyiyang2000/pingboard) · Go
-
-**HTTP uptime and latency monitor with a static status page.** One YAML file of endpoints; status, body and latency assertions; p50/p95/p99 stats; JSONL history; output as a table, JSON, Markdown or a self-contained HTML page. Prebuilt binaries for Linux, macOS and Windows.
-
-[![CI](https://github.com/ziyiyang2000/pingboard/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/pingboard/actions/workflows/ci.yml)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-
-#### [envguard](https://github.com/ziyiyang2000/envguard) · TypeScript
-
-**Validate `.env` files against a typed schema and catch config drift between environments.** Flags missing, empty and undeclared variables and secrets reused across dev / staging / production. Also generates `.env.example`. CLI plus a zero-dependency library.
-
-[![CI](https://github.com/ziyiyang2000/envguard/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/envguard/actions/workflows/ci.yml)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-
-#### [hookrelay](https://github.com/ziyiyang2000/hookrelay) · Python
-
-**Self-hosted webhook relay.** Verifies GitHub, Stripe and HMAC signatures, stores events durably in SQLite, and fans them out to several destinations. Failed deliveries retry with exponential backoff and can be replayed. Includes a live dashboard.
-
-[![CI](https://github.com/ziyiyang2000/hookrelay/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/hookrelay/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-
-### Data & machine learning
-
-#### [ledgerml](https://github.com/ziyiyang2000/ledgerml) · Python
-
-**Reproducible tabular ML experiments from one TOML file.** Cross-validates several scikit-learn models, selects the best without touching the holdout set, and records every run in a local ledger with dataset SHA-256 fingerprints, environment versions, fitted models, an HTML report and a model card.
-
-[![CI](https://github.com/ziyiyang2000/ledgerml/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/ledgerml/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-
-### Systems
-
-#### [dupehound](https://github.com/ziyiyang2000/dupehound) · Rust
-
-**Find and safely remove duplicate files, fast.** Narrows candidates by size, then a head/tail hash, then a parallel streaming BLAKE3 hash, so most files are never read in full. JSON/CSV output; cleanup is a dry run by default and re-verifies files byte-for-byte before deleting or hard-linking. Prebuilt binaries for Linux, macOS and Windows.
-
-[![CI](https://github.com/ziyiyang2000/dupehound/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/dupehound/actions/workflows/ci.yml)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-
-### Desktop
-
-#### [Pomodesk](https://github.com/ziyiyang2000/pomodesk) · Electron + React
-
-**A focused Pomodoro timer and time tracker for the desktop.** Tags, daily goal, streaks, 14-day and per-tag stats, history with CSV export and native notifications. Wall-clock timer logic lives in a pure, unit-tested core; data stays in a local JSON file. Installers for Linux, macOS and Windows.
-
-[![CI](https://github.com/ziyiyang2000/pomodesk/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/pomodesk/actions/workflows/ci.yml)
-![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
-![React](https://img.shields.io/badge/React-087EA4?logo=react&logoColor=white)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/pomodesk/main/docs/stats.png" alt="Pomodesk stats view" width="560" />
-</p>
-
-### Games & graphics
-
-#### [Stackfall](https://github.com/ziyiyang2000/stackfall) · TypeScript · [Play online](https://ziyiyang2000.github.io/stackfall/)
-
-**A falling-block puzzle game for the browser on a deterministic, fully tested engine.** SRS rotation and wall kicks, 7-bag randomizer, hold, T-spins and combos; Marathon, Sprint and Daily modes; a heuristic bot; and replays encoded into shareable links that re-simulate exactly.
-
+**[Stackfall](https://github.com/ziyiyang2000/stackfall)** · TypeScript · Canvas · [▶ Play online](https://ziyiyang2000.github.io/stackfall/)<br/>
+Falling-block puzzle game on a deterministic, tested engine, with a heuristic bot and shareable replay links.<br/>
+基于确定性、经过测试的引擎的下落方块游戏，带启发式机器人与可分享的回放链接。<br/>
 [![CI](https://github.com/ziyiyang2000/stackfall/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/stackfall/actions/workflows/ci.yml)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?logo=html5&logoColor=white)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/stackfall/main/docs/gameplay.png" alt="Stackfall gameplay" width="560" />
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Other projects
+**[dupehound](https://github.com/ziyiyang2000/dupehound)** · Rust · BLAKE3 · rayon<br/>
+Fast duplicate-file finder with staged hashing; cleanup is a dry run by default and verifies files before acting.<br/>
+快速重复文件查找工具，分阶段哈希；清理默认仅预览，执行前会逐字节校验。<br/>
+[![CI](https://github.com/ziyiyang2000/dupehound/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/dupehound/actions/workflows/ci.yml)
 
-| Project | Description |
-|---------|-------------|
-| [personal-task-manager](https://github.com/ziyiyang2000/personal-task-manager) | Python CLI task manager with categories, priorities, due dates, and reporting |
-| [knowledge-base-cli](https://github.com/ziyiyang2000/knowledge-base-cli) | Modular CLI for personal notes with tags, categories, and search |
-| [file-organizer](https://github.com/ziyiyang2000/file-organizer) | Python CLI to organize files by extension or date, with dry-run preview |
-| [open-source-contribution-toolkit](https://github.com/ziyiyang2000/open-source-contribution-toolkit) | GitHub issue/PR templates and a first-time contributor checklist |
-| [docs-helper](https://github.com/ziyiyang2000/docs-helper) | README and CONTRIBUTING templates plus a documentation checklist |
-| [cli-utils](https://github.com/ziyiyang2000/cli-utils) | Small Python utilities for organizing files and summarizing text |
-| [simple-file-tools](https://github.com/ziyiyang2000/simple-file-tools) | Python script for batch-renaming files with a prefix |
-| [open-source-notes](https://github.com/ziyiyang2000/open-source-notes) | Personal notes on contributing to open source |
+</td>
+<td width="50%" valign="top">
 
-## Tech stack
+**[ledgerml](https://github.com/ziyiyang2000/ledgerml)** · Python · scikit-learn<br/>
+Reproducible tabular ML experiments from one TOML file, with a run ledger, HTML reports and model cards.<br/>
+用一个 TOML 文件完成可复现的表格机器学习实验，附实验记录、HTML 报告与模型卡片。<br/>
+[![CI](https://github.com/ziyiyang2000/ledgerml/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/ledgerml/actions/workflows/ci.yml)
 
-Technologies used in the repositories above:
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Languages** &nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+**[Pomodesk](https://github.com/ziyiyang2000/pomodesk)** · Electron · React<br/>
+Desktop Pomodoro timer and time tracker with tags, streaks, stats and CSV export; data stays local.<br/>
+桌面番茄钟与时间追踪，支持标签、连续记录、统计与 CSV 导出，数据保存在本地。<br/>
+[![CI](https://github.com/ziyiyang2000/pomodesk/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/pomodesk/actions/workflows/ci.yml)
 
-**Web & desktop** &nbsp;
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-087EA4?logo=react&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
-![Auth.js](https://img.shields.io/badge/Auth.js-000000)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**Backend & data** &nbsp;
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
+**[hookrelay](https://github.com/ziyiyang2000/hookrelay)** · Python · FastAPI<br/>
+Self-hosted webhook relay: signature verification, durable SQLite storage, retries, replay and a live dashboard.<br/>
+自托管 Webhook 中继：签名校验、SQLite 持久化、失败重试、重放与实时面板。<br/>
+[![CI](https://github.com/ziyiyang2000/hookrelay/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/hookrelay/actions/workflows/ci.yml)
 
-**Testing & CI** &nbsp;
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
-![cargo test](https://img.shields.io/badge/cargo_test-000000?logo=rust&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Why sponsor
+**[pingboard](https://github.com/ziyiyang2000/pingboard)** · Go<br/>
+HTTP uptime and latency monitor with YAML config, assertions, p50/p95/p99 stats and a static status page.<br/>
+HTTP 可用性与延迟监控，支持 YAML 配置、断言、p50/p95/p99 统计与静态状态页。<br/>
+[![CI](https://github.com/ziyiyang2000/pingboard/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/pingboard/actions/workflows/ci.yml)
 
-Sponsorship helps me put time into maintaining these projects and building new open-source tools — writing tests, improving documentation, and keeping the code usable for other people.
+</td>
+<td width="50%" valign="top">
 
-赞助将用于投入时间维护现有开源项目、完善测试与文档，以及继续开发新的实用工具。
+**[envguard](https://github.com/ziyiyang2000/envguard)** · TypeScript · Node.js<br/>
+Validate `.env` files against a typed schema and catch configuration drift between environments.<br/>
+按类型化模式校验 `.env` 文件，发现不同环境之间的配置漂移。<br/>
+[![CI](https://github.com/ziyiyang2000/envguard/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/envguard/actions/workflows/ci.yml)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Smaller tools &amp; notes · 小型工具与笔记</b></summary>
+
+<br/>
+
+| Project | Description · 说明 |
+|---|---|
+| [personal-task-manager](https://github.com/ziyiyang2000/personal-task-manager) | Python CLI task manager · Python 命令行任务管理 |
+| [knowledge-base-cli](https://github.com/ziyiyang2000/knowledge-base-cli) | CLI for personal notes with tags and search · 带标签与搜索的笔记命令行工具 |
+| [file-organizer](https://github.com/ziyiyang2000/file-organizer) | Organize files by extension or date, with dry-run preview · 按扩展名或日期整理文件，支持预览 |
+| [cli-utils](https://github.com/ziyiyang2000/cli-utils) | Small Python utilities for files and text · Python 文件与文本小工具 |
+| [simple-file-tools](https://github.com/ziyiyang2000/simple-file-tools) | Batch-rename files with a prefix · 批量为文件添加前缀 |
+| [open-source-contribution-toolkit](https://github.com/ziyiyang2000/open-source-contribution-toolkit) | Issue/PR templates and a first-contribution checklist · Issue/PR 模板与首次贡献清单 |
+| [docs-helper](https://github.com/ziyiyang2000/docs-helper) | README / CONTRIBUTING templates and a docs checklist · 文档模板与文档检查清单 |
+| [open-source-notes](https://github.com/ziyiyang2000/open-source-notes) | Personal notes on open-source contribution · 开源贡献笔记 |
+
+</details>
+
+---
+
+## ◈ Tech stack · 技术栈
+
+<div align="center">
+
+**Languages · 语言** &nbsp;
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+
+**Graphics & UI · 图形与界面** &nbsp;
+![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?logo=html5&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+
+**Backend & data · 后端与数据** &nbsp;
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+
+**Quality · 质量保障** &nbsp;
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![cargo test](https://img.shields.io/badge/cargo_test-000000?logo=rust&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+### ☕ Support · 支持
+
+Sponsorship goes toward maintaining these projects — tests, documentation and new features — and building the next ones.
+
+赞助将用于维护这些项目（测试、文档与新功能），以及开发新的开源项目。
+
+</div>
