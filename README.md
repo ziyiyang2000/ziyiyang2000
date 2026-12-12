@@ -51,6 +51,37 @@ Look inside a small GPT: watch byte-level BPE tokenization merge step by step, a
 
 </td>
 </tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🧩 Mixoria
+**Mixture-of-Experts Routing Lab**
+**混合专家路由实验室**
+
+<a href="https://github.com/ziyiyang2000/mixoria"><img src="https://raw.githubusercontent.com/ziyiyang2000/mixoria/main/docs/routing.png" alt="Mixoria Mixture-of-Experts routing heatmap and expert utilisation" /></a>
+
+Sparse Mixture-of-Experts transformer: Switch-style top-k routing, load-balancing loss, token→expert assignment and expert utilisation — a tiny sparse LLM in the browser.<br/>
+稀疏混合专家（MoE）Transformer：Switch 风格 top-k 路由、负载均衡损失、token→专家分配与利用率可视化——浏览器里的微型稀疏大语言模型。
+
+**[▶ Open the MoE lab · 打开实验室](https://ziyiyang2000.github.io/mixoria/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/mixoria)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### ⚡ Speclens
+**Speculative Decoding & KV-Cache Microscope**
+**推测解码与 KV 缓存显微镜**
+
+<a href="https://github.com/ziyiyang2000/speclens"><img src="https://raw.githubusercontent.com/ziyiyang2000/speclens/main/docs/speculative.png" alt="Speclens speculative decoding acceptance tree and KV-cache" /></a>
+
+Speculative decoding for LLM inference: tiny draft + larger target GPT, acceptance tree, KV-cache occupancy and estimated FLOPs speedup.<br/>
+大语言模型推测解码：小草稿 + 较大目标 GPT、接受树、KV 缓存占用与 FLOPs 加速估计。
+
+**[▶ Open the microscope · 打开显微镜](https://ziyiyang2000.github.io/speclens/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/speclens)
+
+</td>
+</tr>
 </table>
 
 ---
