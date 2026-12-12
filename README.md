@@ -18,6 +18,43 @@
 
 ---
 
+## ✦ AI & large language models · AI 与大语言模型
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🧠 Tensoria
+**In-Browser LLM Training Lab**
+**浏览器内大语言模型训练实验室**
+
+<a href="https://github.com/ziyiyang2000/tensoria"><img src="https://raw.githubusercontent.com/ziyiyang2000/tensoria/main/docs/training-curve.png" alt="Tensoria training a tiny GPT-style language model with live loss curves and attention maps" /></a>
+
+Train a tiny GPT-style large language model (LLM) from scratch, entirely in your browser, on a hand-written tensor engine with automatic differentiation.<br/>
+在浏览器中从零训练一个微型 GPT 式大语言模型（LLM），底层是手写的张量引擎与自动微分。
+
+**[▶ Train a model · 开始训练](https://ziyiyang2000.github.io/tensoria/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/tensoria)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🔬 Lexiscope
+**LLM Tokenizer & Attention Microscope**
+**大语言模型分词与注意力显微镜**
+
+<a href="https://github.com/ziyiyang2000/lexiscope"><img src="https://raw.githubusercontent.com/ziyiyang2000/lexiscope/main/docs/model.png" alt="Lexiscope showing causal attention maps, next-token prediction and the residual stream of a small GPT" /></a>
+
+Look inside a small GPT: watch byte-level BPE tokenization merge step by step, and inspect attention maps, token embeddings and next-token predictions.<br/>
+深入观察小型 GPT：逐步回放字节级 BPE 分词的合并过程，查看注意力图、词嵌入与下一词预测。
+
+**[▶ Open the microscope · 打开显微镜](https://ziyiyang2000.github.io/lexiscope/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/lexiscope)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## ✦ Flagship projects · 旗舰项目
 
 <table>
