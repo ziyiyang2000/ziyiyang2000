@@ -2,9 +2,9 @@
 
 # ZIYI YANG
 
-### Engineering simulations, generative systems and developer tools — from the physics engine to the interface.
+### AI large-model training, computer vision, LLMs and corpus pipelines — with simulations as auxiliary work.
 
-### 从物理引擎到用户界面，构建仿真系统、生成式系统与开发者工具。
+### 专注 AI 大模型训练、计算机视觉、大语言模型与语料管线；物理仿真作为辅助方向。
 
 <br/>
 
@@ -12,13 +12,13 @@
 
 <br/>
 
-**Interactive simulations that run entirely in the browser · 在浏览器中完整运行的交互式仿真**
+**Teaching-scale, from-scratch labs that run in the browser · 在浏览器中运行的教学规模、从零实现实验室**
 
 </div>
 
 ---
 
-## ✦ AI & large language models · AI 与大语言模型
+## ✦ AI large-model training · AI 大模型训练
 
 <table>
 <tr>
@@ -30,55 +30,24 @@
 
 <a href="https://github.com/ziyiyang2000/tensoria"><img src="https://raw.githubusercontent.com/ziyiyang2000/tensoria/main/docs/training-curve.png" alt="Tensoria training a tiny GPT-style language model with live loss curves and attention maps" /></a>
 
-Train a tiny GPT-style large language model (LLM) from scratch, entirely in your browser, on a hand-written tensor engine with automatic differentiation.<br/>
-在浏览器中从零训练一个微型 GPT 式大语言模型（LLM），底层是手写的张量引擎与自动微分。
+Train a tiny GPT-style LLM from scratch on a hand-written tensor engine with reverse-mode AD.<br/>
+在手写张量引擎与反向自动微分上，从零训练微型 GPT 式大语言模型。
 
 **[▶ Train a model · 开始训练](https://ziyiyang2000.github.io/tensoria/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/tensoria)
 
 </td>
 <td width="50%" valign="top" align="center">
 
-### 🔬 Lexiscope
-**LLM Tokenizer & Attention Microscope**
-**大语言模型分词与注意力显微镜**
+### 🛠️ Trainlens
+**Training Systems Lab**
+**训练系统实验室**
 
-<a href="https://github.com/ziyiyang2000/lexiscope"><img src="https://raw.githubusercontent.com/ziyiyang2000/lexiscope/main/docs/model.png" alt="Lexiscope showing causal attention maps, next-token prediction and the residual stream of a small GPT" /></a>
+<a href="https://github.com/ziyiyang2000/trainlens"><img src="https://raw.githubusercontent.com/ziyiyang2000/trainlens/main/docs/training.png" alt="Trainlens AdamW moments, LR schedule and LoRA telemetry" /></a>
 
-Look inside a small GPT: watch byte-level BPE tokenization merge step by step, and inspect attention maps, token embeddings and next-token predictions.<br/>
-深入观察小型 GPT：逐步回放字节级 BPE 分词的合并过程，查看注意力图、词嵌入与下一词预测。
+AdamW moments, warmup + cosine schedules, gradient accumulation, clipping, loss scaling, LoRA and checkpoints.<br/>
+AdamW 动量、warmup+余弦日程、梯度累积、裁剪、损失缩放、LoRA 与检查点。
 
-**[▶ Open the microscope · 打开显微镜](https://ziyiyang2000.github.io/lexiscope/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/lexiscope)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🧩 Mixoria
-**Mixture-of-Experts Routing Lab**
-**混合专家路由实验室**
-
-<a href="https://github.com/ziyiyang2000/mixoria"><img src="https://raw.githubusercontent.com/ziyiyang2000/mixoria/main/docs/routing.png" alt="Mixoria Mixture-of-Experts routing heatmap and expert utilisation" /></a>
-
-Sparse Mixture-of-Experts transformer: Switch-style top-k routing, load-balancing loss, token→expert assignment and expert utilisation — a tiny sparse LLM in the browser.<br/>
-稀疏混合专家（MoE）Transformer：Switch 风格 top-k 路由、负载均衡损失、token→专家分配与利用率可视化——浏览器里的微型稀疏大语言模型。
-
-**[▶ Open the MoE lab · 打开实验室](https://ziyiyang2000.github.io/mixoria/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/mixoria)
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### ⚡ Speclens
-**Speculative Decoding & KV-Cache Microscope**
-**推测解码与 KV 缓存显微镜**
-
-<a href="https://github.com/ziyiyang2000/speclens"><img src="https://raw.githubusercontent.com/ziyiyang2000/speclens/main/docs/speculative.png" alt="Speclens speculative decoding acceptance tree and KV-cache" /></a>
-
-Speculative decoding for LLM inference: tiny draft + larger target GPT, acceptance tree, KV-cache occupancy and estimated FLOPs speedup.<br/>
-大语言模型推测解码：小草稿 + 较大目标 GPT、接受树、KV 缓存占用与 FLOPs 加速估计。
-
-**[▶ Open the microscope · 打开显微镜](https://ziyiyang2000.github.io/speclens/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/speclens)
+**[▶ Open the lab · 打开实验室](https://ziyiyang2000.github.io/trainlens/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/trainlens)
 
 </td>
 </tr>
@@ -86,7 +55,139 @@ Speculative decoding for LLM inference: tiny draft + larger target GPT, acceptan
 
 ---
 
-## ✦ Flagship projects · 旗舰项目
+## ✦ Computer vision · 计算机视觉
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 👁️ Visoria
+**Vision Transformer Lab**
+**视觉 Transformer 实验室**
+
+<a href="https://github.com/ziyiyang2000/visoria"><img src="https://raw.githubusercontent.com/ziyiyang2000/visoria/main/docs/inspect.png" alt="Visoria Vision Transformer patches and predictions" /></a>
+
+Train a tiny ViT on synthetic 16×16 shapes; inspect patches, CLS→patch attention and class probabilities.<br/>
+在合成 16×16 形状上训练微型 ViT；观察图像块、CLS→patch 注意力与类别概率。
+
+**[▶ Open the lab · 打开实验室](https://ziyiyang2000.github.io/visoria/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/visoria)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<p align="left">
+
+Teaching-scale computer vision — not ImageNet production training.<br/>
+教学规模计算机视觉，不是 ImageNet 生产训练。
+
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ Large language models · 大语言模型
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🔬 Lexiscope
+**Tokenizer & Attention Microscope**
+**分词与注意力显微镜**
+
+<a href="https://github.com/ziyiyang2000/lexiscope"><img src="https://raw.githubusercontent.com/ziyiyang2000/lexiscope/main/docs/model.png" alt="Lexiscope attention maps and next-token prediction" /></a>
+
+Byte-level BPE merges, causal attention maps, embeddings and next-token probabilities of a small GPT.<br/>
+字节级 BPE 合并、因果注意力图、词嵌入与小型 GPT 的下一词概率。
+
+**[▶ Open the microscope · 打开显微镜](https://ziyiyang2000.github.io/lexiscope/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/lexiscope)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🧩 Mixoria
+**Mixture-of-Experts Routing Lab**
+**混合专家路由实验室**
+
+<a href="https://github.com/ziyiyang2000/mixoria"><img src="https://raw.githubusercontent.com/ziyiyang2000/mixoria/main/docs/routing.png" alt="Mixoria MoE routing heatmap" /></a>
+
+Sparse MoE transformer: top-k routing, load-balancing loss, token→expert assignment and utilisation.<br/>
+稀疏 MoE Transformer：top-k 路由、负载均衡损失、token→专家分配与利用率。
+
+**[▶ Open the MoE lab · 打开实验室](https://ziyiyang2000.github.io/mixoria/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/mixoria)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### ⚡ Speclens
+**Speculative Decoding & KV-Cache**
+**推测解码与 KV 缓存**
+
+<a href="https://github.com/ziyiyang2000/speclens"><img src="https://raw.githubusercontent.com/ziyiyang2000/speclens/main/docs/speculative.png" alt="Speclens speculative decoding acceptance tree" /></a>
+
+Draft + target GPT, acceptance tree, KV-cache occupancy and estimated FLOPs speedup.<br/>
+草稿+目标 GPT、接受树、KV 缓存占用与 FLOPs 加速估计。
+
+**[▶ Open the microscope · 打开显微镜](https://ziyiyang2000.github.io/speclens/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/speclens)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<p align="left">
+
+All LLM demos above are teaching-scale models that run entirely in the browser.<br/>
+以上大语言模型演示均为可在浏览器中完整运行的教学规模模型。
+
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ Corpus & data · 语料与数据
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 📚 Corpura
+**Corpus Pipeline Lab**
+**语料管线实验室**
+
+<a href="https://github.com/ziyiyang2000/corpura"><img src="https://raw.githubusercontent.com/ziyiyang2000/corpura/main/docs/pipeline.png" alt="Corpura corpus cleaning and dedup funnel" /></a>
+
+Cleaning, normalization, quality filters, exact + MinHash near-dedup, script/token stats and n-gram contamination checks.<br/>
+清洗、归一化、质量过滤、精确与 MinHash 近重复删除、文种/token 统计与 n-gram 污染检查。
+
+**[▶ Open the lab · 打开实验室](https://ziyiyang2000.github.io/corpura/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/corpura)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<p align="left">
+
+Uses a tiny built-in original sample corpus — not scraped books.<br/>
+使用内置原创小样本语料，不抓取书籍。
+
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ Auxiliary · 辅助方向（物理仿真与生成艺术）
+
+Physics engines and generative art stay as secondary workstreams.<br/>
+物理引擎与生成艺术保留为次要方向。
 
 <table>
 <tr>
@@ -96,9 +197,9 @@ Speculative decoding for LLM inference: tiny draft + larger target GPT, acceptan
 **Gravitational N-Body Observatory**
 **引力 N 体模拟观测台**
 
-<a href="https://github.com/ziyiyang2000/orbitalis"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/collision.png" alt="Orbitalis simulating a collision of two galaxies" /></a>
+<a href="https://github.com/ziyiyang2000/orbitalis"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/collision.png" alt="Orbitalis galaxy collision" /></a>
 
-**[▶ Launch the observatory · 启动观测台](https://ziyiyang2000.github.io/orbitalis/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/orbitalis)
+**[▶ Launch · 启动](https://ziyiyang2000.github.io/orbitalis/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/orbitalis)
 
 </td>
 <td width="50%" valign="top" align="center">
@@ -107,106 +208,13 @@ Speculative decoding for LLM inference: tiny draft + larger target GPT, acceptan
 **Node-Based Generative Art Studio**
 **节点式生成艺术工作室**
 
-<a href="https://github.com/ziyiyang2000/aetherflow"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/studio.png" alt="AetherFlow node editor with a live generative art preview" /></a>
+<a href="https://github.com/ziyiyang2000/aetherflow"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/studio.png" alt="AetherFlow node editor" /></a>
 
-**[▶ Open the studio · 打开工作室](https://ziyiyang2000.github.io/aetherflow/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/aetherflow)
+**[▶ Open · 打开](https://ziyiyang2000.github.io/aetherflow/)** &nbsp;·&nbsp; [Source · 源码](https://github.com/ziyiyang2000/aetherflow)
 
 </td>
 </tr>
 </table>
-
----
-
-### 🪐 [Orbitalis](https://github.com/ziyiyang2000/orbitalis) — Gravitational N-Body Observatory
-
-[![CI](https://github.com/ziyiyang2000/orbitalis/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/orbitalis/actions/workflows/ci.yml)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?logo=html5&logoColor=white) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-success) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-
-**Thousands of bodies, one force: gravity. Watch galaxies collide in real time, right in your browser.**
-
-**数千个天体，同一种力：引力。在浏览器中实时观看星系碰撞。**
-
-<p align="center">
-  <a href="https://ziyiyang2000.github.io/orbitalis/"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/galaxy.png" alt="Orbitalis spiral galaxy scenario" width="900" /></a>
-</p>
-
-<table>
-<tr>
-<td width="33%"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/quadtree.png" alt="Barnes–Hut quadtree overlay" /></td>
-<td width="33%"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/figure8.png" alt="Figure-eight three-body choreography" /></td>
-<td width="33%"><img src="https://raw.githubusercontent.com/ziyiyang2000/orbitalis/main/docs/solar-zh.png" alt="Star system with asteroid belt, Chinese UI" /></td>
-</tr>
-<tr>
-<td align="center"><sub>Barnes–Hut quadtree · 四叉树可视化</sub></td>
-<td align="center"><sub>Figure-eight three-body orbit · 三体 8 字轨道</sub></td>
-<td align="center"><sub>Star system, 中文界面 · 恒星系统</sub></td>
-</tr>
-</table>
-
-| | |
-|---|---|
-| 🌳 **Barnes–Hut quadtree** | Near O(n log n) gravity with an adjustable opening angle θ, checked against an exact O(n²) reference solver · 近似 O(n log n) 引力计算，θ 可调，并与精确的 O(n²) 求解器对照验证 |
-| 🧭 **Three integrators** | Symplectic leapfrog, RK4 and semi-implicit Euler — switch live and compare · 辛蛙跳、RK4 与半隐式欧拉，可实时切换对比 |
-| 🌌 **Seven scenarios** | Galaxy collision, spiral galaxy, star system, figure-eight orbit, cluster collapse, circumbinary disk, random cloud · 星系碰撞、螺旋星系、恒星系统、8 字轨道、星团坍缩、双星盘、随机云 |
-| 📈 **Live telemetry** | FPS, step time, total energy and energy drift, with a scrolling energy chart · 帧率、单步耗时、总能量与能量漂移，附实时能量曲线 |
-| 🖱️ **Hands-on** | Launch bodies by dragging, inspect and remove bodies, pan, zoom, export JSON / PNG, share via URL · 拖拽发射天体，查看与移除，平移缩放，导出 JSON / PNG，通过链接分享 |
-| 🪶 **Zero dependencies** | TypeScript + Canvas 2D, bilingual English / 中文 UI, deployed to GitHub Pages by CI · 零运行时依赖，中英双语界面，由 CI 部署到 GitHub Pages |
-
-<div align="center">
-
-**[▶ Launch Orbitalis · 启动 Orbitalis](https://ziyiyang2000.github.io/orbitalis/)** &nbsp;·&nbsp; [Repository · 仓库](https://github.com/ziyiyang2000/orbitalis) &nbsp;·&nbsp; [中文说明](https://github.com/ziyiyang2000/orbitalis/blob/main/README_zh.md)
-
-</div>
-
----
-
-### 🎛️ [AetherFlow](https://github.com/ziyiyang2000/aetherflow) — Node-Based Generative Art Studio
-
-[![CI](https://github.com/ziyiyang2000/aetherflow/actions/workflows/ci.yml/badge.svg)](https://github.com/ziyiyang2000/aetherflow/actions/workflows/ci.yml)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?logo=html5&logoColor=white) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-success) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-
-**Wire nodes together, watch art emerge. Procedural visuals and looping motion graphics — no code, no install, no account.**
-
-**连接节点，让艺术自然生长。程序化视觉与循环动态图形——无需代码、无需安装、无需账号。**
-
-<p align="center">
-  <a href="https://ziyiyang2000.github.io/aetherflow/"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/studio.png" alt="AetherFlow studio with the node graph and live output" width="900" /></a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-aurora.png" alt="Aurora flow" width="150" />
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-plasma.png" alt="Neon plasma" width="150" />
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-cells.png" alt="Organic cells" width="150" />
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-kaleido.png" alt="Kaleidoscope" width="150" />
-  <img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/art-tiles.png" alt="Pulsing tiles" width="150" />
-  <br/><sub>Five starter templates: Aurora flow · Neon plasma · Organic cells · Kaleidoscope · Pulsing tiles<br/>五个内置模板：极光流 · 霓虹等离子 · 有机细胞 · 万花筒 · 脉动瓷砖</sub>
-</p>
-
-| | |
-|---|---|
-| 🧩 **Visual node editor** | Infinite canvas, typed ports (number, vector, colour) with automatic conversion · 无限画布，类型化端口（数值、向量、颜色），自动类型转换 |
-| 🔢 **28 node types** | Noise, fractal noise, Worley cells, SDFs, domain warp, tiling, polar coordinates, kaleidoscope, colour ramps and blend modes · 噪声、分形噪声、Worley 细胞、SDF、域扭曲、平铺、极坐标、万花筒、色彩渐变与混合模式 |
-| 👁️ **Live previews** | Every node shows a thumbnail of its own output · 每个节点都实时显示自身输出的缩略图 |
-| ⏱️ **Animation timeline** | Play, pause, scrub; the Time node drives evolving motion · 播放、暂停、拖动时间轴，由 Time 节点驱动动态变化 |
-| 🛡️ **Safe editing** | Cycle detection, undo/redo, duplicate, and auto layout · 环路检测、撤销/重做、复制与自动布局 |
-| 📤 **Save, share, export** | JSON projects, graphs shared inside a URL, PNG up to 4096², 6-second WebM clips · JSON 工程、通过链接分享整张图、最高 4096² PNG、6 秒 WebM 视频 |
-
-<table>
-<tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/kaleidoscope.png" alt="AetherFlow kaleidoscope graph" /></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/ziyiyang2000/aetherflow/main/docs/plasma-zh.png" alt="AetherFlow neon plasma with the Chinese UI" /></td>
-</tr>
-<tr>
-<td align="center"><sub>Kaleidoscope graph · 万花筒节点图</sub></td>
-<td align="center"><sub>Neon plasma, 中文界面 · 霓虹等离子</sub></td>
-</tr>
-</table>
-
-<div align="center">
-
-**[▶ Open AetherFlow · 打开 AetherFlow](https://ziyiyang2000.github.io/aetherflow/)** &nbsp;·&nbsp; [Repository · 仓库](https://github.com/ziyiyang2000/aetherflow) &nbsp;·&nbsp; [中文说明](https://github.com/ziyiyang2000/aetherflow/blob/main/README_zh.md)
-
-</div>
 
 ---
 
